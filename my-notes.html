@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>โน้ตส่วนตัว</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500;600&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sea-deep:#1c6fa8;--sea:#3fa9dc;--sea-light:#8fd3f4;
+    --sky:#eef8fc;--sky-2:#f7fbfd;--sand:#fffaf1;--white:#ffffff;
+    --text:#1f3b4d;--muted:#5f7d8f;--line:#dcedf4;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:'Prompt','Mitr',-apple-system,BlinkMacSystemFont,sans-serif;
+    background:linear-gradient(180deg,var(--sky) 0%,var(--sky-2) 400px,#ffffff 100%);
+    color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:640px;margin:0 auto;padding:0 20px 60px;}
+  .warn{
+    background:#fff3e0;border:1px solid #ffdca8;color:#8a5a12;
+    font-size:12.5px;text-align:center;padding:8px 12px;border-radius:0 0 12px 12px;
+  }
+  .hero{text-align:center;padding:40px 20px 20px;}
+  .hero h1{font-family:'Mitr',sans-serif;font-weight:500;font-size:26px;margin:0 0 8px;color:var(--sea-deep);}
+  .hero p{color:var(--muted);font-size:14px;max-width:420px;margin:0 auto;}
+  .section{margin-top:34px;}
+  .section-head h2{font-family:'Mitr',sans-serif;font-weight:500;font-size:18px;margin:0 0 6px;color:var(--sea-deep);}
+  .section-note{color:var(--muted);font-size:13px;margin:0 0 14px;}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:18px;
+    padding:18px 20px;margin-bottom:14px;box-shadow:0 3px 14px rgba(28,111,168,0.06);
+  }
+  .card h3{font-size:16px;margin:0 0 6px;}
+  .badges{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 10px;}
+  .badge{font-size:11.5px;background:var(--sky);color:var(--sea-deep);padding:3px 9px;border-radius:999px;border:1px solid var(--line);}
+  .review{font-size:14px;color:#3c5769;margin:0 0 12px;}
+  .meta{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted);margin-bottom:14px;}
+  .actions{display:flex;flex-wrap:wrap;gap:8px;}
+  .btn{text-decoration:none;font-size:13px;padding:9px 14px;border-radius:12px;font-weight:500;display:inline-flex;align-items:center;gap:5px;}
+  .btn-primary{background:var(--sea);color:#fff;}
+  .btn-outline{background:#fff;color:var(--sea-deep);border:1px solid var(--sea-light);}
+  .btn-text{color:var(--muted);border:1px solid var(--line);background:var(--sky);}
+  .flag{background:#fff1ec;color:#c0522f;border-color:#ffe1d3;}
+
+  .checklist{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:18px 20px;}
+  .checklist label{display:flex;align-items:flex-start;gap:10px;font-size:14px;margin-bottom:12px;color:#3c5769;}
+  .checklist input{margin-top:3px;}
+
+  .notes{
+    background:var(--sand);border:1px dashed var(--sea-light);border-radius:14px;
+    padding:16px 18px;font-size:13.5px;color:#6b5636;min-height:120px;
+  }
+  .notes textarea{
+    width:100%;min-height:100px;border:none;background:transparent;resize:vertical;
+    font-family:inherit;font-size:14px;color:#4a3820;outline:none;
+  }
+
+  footer{text-align:center;margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;}
+</style>
+</head>
+<body>
+<div class="warn">🔒 หน้านี้ส่วนตัว ไม่ได้กันรหัสผ่านจริงๆ นะ — อย่าแชร์ลิงก์นี้ให้ใคร</div>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>โน้ตวางแผนของตัวเอง</h1>
+    <p>เก็บไว้ดูคนเดียว ไม่ใช่หน้าที่จะส่งให้พี่เนียร์</p>
+  </div>
+
+  <!-- ===== DATE PLAN ===== -->
+  <div class="section">
+    <div class="section-head"><h2>🍝 แผนเดทสัปดาห์นี้ (เชียงราย)</h2></div>
+    <p class="section-note">พี่เนียร์บอกว่าเอาแบบสเต็ก/สปาเก็ตตี้ได้ เลยเลือกร้านที่เปิดช่วงบ่าย-เย็นจริงๆ มาให้ (เช็คแล้วว่าไม่ปิดก่อนเวลานัด)</p>
+
+    <div class="card">
+      <div class="badges"><span class="badge">ตัวเลือกหลัก</span><span class="badge">อิตาเลียนแท้</span></div>
+      <h3>Chef Sasa</h3>
+      <p class="review">เชฟอิตาเลียนจริง คะแนน 4.2/5 ติดอันดับ 19 จาก 306 ร้านในเชียงราย พาสต้า/พิซซ่าเด่น เปิดตั้งแต่บ่ายโมงครึ่งยันเย็น ไม่ต้องรีบ</p>
+      <div class="meta">
+        <span>เปิดตั้งแต่ 14:00 น.</span>
+        <span>ไม่มีราคาชัดใน Wongnai — โทรเช็คก่อน: 084-837-3389</span>
+        <span>882 ซ.พหลโยธิน ต.เวียง อ.เมืองเชียงราย</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Chef%20Sasa%20Chiang%20Rai" target="_blank" rel="noopener">ดูแผนที่</a>
+        <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=Chef%20Sasa%20Chiang%20Rai" target="_blank" rel="noopener">นำทาง</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="badges"><span class="badge">วิวสวย</span><span class="badge">มีทั้งสเต็ก+สปาเก็ตตี้</span></div>
+      <h3>เบลนด์สุข (BlendSook)</h3>
+      <p class="review">ฟาร์มคาเฟ่ วิวภูเขา บรรยากาศชิล มีสปาเก็ตตี้เส้นดำผัดปลาส้มกับสเต็กปลากะพง เปิดยาวถึง 4 ทุ่ม เผื่อกินยาวๆ ได้</p>
+      <div class="meta">
+        <span>เปิดทุกวัน 09:30–22:00 น.</span>
+        <span>ประมาณ 101–1,000฿/คน (ขึ้นกับเมนู) · อ้างอิง Wongnai</span>
+        <span>232 ม.3 ต.นางแล อ.เมืองเชียงราย (ใกล้ ม.แม่ฟ้าหลวง)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=%E0%B9%80%E0%B8%9A%E0%B8%A5%E0%B8%99%E0%B8%94%E0%B9%8C%E0%B8%AA%E0%B8%B8%E0%B8%82%20%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%A5%20%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A2" target="_blank" rel="noopener">ดูแผนที่</a>
+        <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=%E0%B9%80%E0%B8%9A%E0%B8%A5%E0%B8%99%E0%B8%94%E0%B9%8C%E0%B8%AA%E0%B8%B8%E0%B8%82%20%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%A5%20%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A2" target="_blank" rel="noopener">นำทาง</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="badges"><span class="badge">ประหยัดกว่า</span></div>
+      <h3>สุดเขต สเต็ก</h3>
+      <p class="review">ร้านสเต็กท้องถิ่นที่คนแนะนำเยอะ ราคาย่อมเยา ถ้างบตึงช่วงทดลองงานเลือกร้านนี้ได้สบายกระเป๋ากว่า</p>
+      <div class="meta">
+        <span>เปิดทุกวัน 11:00–22:00 น.</span>
+        <span>ประมาณ 101–250฿/คน · อ้างอิง Wongnai</span>
+        <span>ถ.บรรพปราการ ตรงข้าม ร.ร.สามัคคีวิทยาคม อ.เมืองเชียงราย</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%80%E0%B8%82%E0%B8%95%20%E0%B8%AA%E0%B9%80%E0%B8%95%E0%B9%87%E0%B8%81%20%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A2" target="_blank" rel="noopener">ดูแผนที่</a>
+        <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%80%E0%B8%82%E0%B8%95%20%E0%B8%AA%E0%B9%80%E0%B8%95%E0%B9%87%E0%B8%81%20%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A2" target="_blank" rel="noopener">นำทาง</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="badges"><span class="badge flag">ตัดออกแล้ว</span></div>
+      <h3>Barn House Pizzeria (สิงห์ปาร์ค)</h3>
+      <p class="review">มีสเต็ก+สปาเก็ตตี้ วิวสวยมาก แต่ปิด 16:00 — ไม่ทันเวลานัด เลยไม่เอามาเป็นตัวเลือกหลัก เก็บไว้เผื่อวันไหนนัดกันตอนกลางวันแทน</p>
+    </div>
+  </div>
+
+  <!-- ===== CHECKLIST ===== -->
+  <div class="section">
+    <div class="section-head"><h2>✅ เช็คลิสต์ก่อนไป</h2></div>
+    <div class="checklist">
+      <label><input type="checkbox"> ทักถามเวลาที่เธอสะดวกจริงๆ ก่อน (อย่ากำหนดเวลาให้)</label>
+      <label><input type="checkbox"> โทรเช็คร้านล่วงหน้าว่ายังเปิดปกติ / ต้องจองมั้ย</label>
+      <label><input type="checkbox"> เผื่องบไว้ ~300–500฿/คน (จากช่วงราคาที่หาไว้)</label>
+      <label><input type="checkbox"> เผื่อแผนสำรองถ้าฝนตกหรือร้านเต็ม</label>
+      <label><input type="checkbox"> เช็คระยะทาง/เวลาขับรถจากจุดที่เธออยู่จริง</label>
+    </div>
+  </div>
+
+  <!-- ===== FREE NOTES ===== -->
+  <div class="section">
+    <div class="section-head"><h2>📝 โน้ตอิสระ</h2></div>
+    <p class="section-note">พิมพ์อะไรก็ได้ตรงนี้ — แต่หมายเหตุ: พิมพ์แล้วจะหายเมื่อปิดหน้าเว็บ เพราะเป็นไฟล์ static ไม่ได้เชื่อมฐานข้อมูล ถ้าอยากเก็บถาวรให้ copy ไปวางที่โน้ตในมือถือแทน</p>
+    <div class="notes">
+      <textarea placeholder="เขียนอะไรก็ได้ตรงนี้เลยคับ..."></textarea>
+    </div>
+  </div>
+
+  <footer>
+    หน้านี้ทำไว้ใช้เองคนเดียว · อัปเดตล่าสุด กรกฎาคม 2026
+  </footer>
+
+</div>
+</body>
+</html>
